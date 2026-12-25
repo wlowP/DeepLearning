@@ -1,4 +1,6 @@
 .idea
 .vscode
 .ipynb_checkpoints
-models
+model
+data
+!data/phone.csv
