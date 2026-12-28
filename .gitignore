@@ -2,6 +2,9 @@
 .vscode
 .ipynb_checkpoints
 model
+scratch.py
+runs
 data
 !data/phone.csv
 !data/jaychou_lyrics.txt
+!data/SimHei.ttf
