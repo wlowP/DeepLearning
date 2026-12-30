@@ -5,6 +5,9 @@ model
 scratch.py
 runs
 data
+# 小的数据集直接上传
 !data/phone.csv
 !data/jaychou_lyrics.txt
 !data/SimHei.ttf
+!data/hotel_review_train.tsv
+!data/hotel_review_dev.tsv
