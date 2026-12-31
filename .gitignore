@@ -11,3 +11,4 @@ data
 !data/SimHei.ttf
 !data/hotel_review_train.tsv
 !data/hotel_review_dev.tsv
+!data/name_classification.txt
